@@ -1,0 +1,20 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model checkpoints / binaries
+models/*.joblib
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE / OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
